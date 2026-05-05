@@ -1,0 +1,19 @@
+<section class="card">
+  <h1>Заметки</h1>
+  <form id="note-form" class="form">
+    <input id="note-input" type="text" placeholder="Новая заметка" autocomplete="off" required>
+    <button type="submit">Добавить</button>
+  </form>
+</section>
+<section class="card">
+  <h2>Заметка с напоминанием</h2>
+  <form id="reminder-form" class="form reminder-form">
+    <input id="reminder-text" type="text" placeholder="Текст напоминания" autocomplete="off" required>
+    <input id="reminder-time" type="datetime-local" required>
+    <button type="submit">Добавить с напоминанием</button>
+  </form>
+</section>
+<section class="card">
+  <h2>Список заметок</h2>
+  <ul id="notes-list" class="notes-list"></ul>
+</section>
